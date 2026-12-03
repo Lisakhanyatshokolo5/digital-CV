@@ -228,7 +228,13 @@ The charter also identifies respect, transparency, accountability, trust and a l
 </iframe>
 
 ## Reflection
-Varsity MentorHub is a team project aimed at connecting university students with mentorship and accessible learning resources. To work effectively towards this goal, the team needed a clear understanding of its purpose, individual responsibilities and working agreements. As the Product Owner, my responsibility was to contribute to defining the project's direction and ensuring that the team understood its objectives. We established team roles, communication channels, values and ways of working to support collaboration and accountability. When the team composition changed, the charter needed to be updated to reflect the new team structure. This experience taught me that an Agile Team Charter is important for establishing shared expectations and should be reviewed whenever team roles or project requirements change.
+**Situation:** Varsity MentorHub was developed as a collaborative Agile project aimed at connecting university students with mentorship opportunities and accessible learning resources. To ensure effective teamwork, it was necessary to establish a shared understanding of the project's purpose, team responsibilities, communication methods and working agreements.
+
+**Task:** As the Product Owner, my responsibility was to contribute to establishing the project's direction, communicating its objectives and ensuring that the team had a clear understanding of its roles and responsibilities.
+
+**Action:** I contributed to defining the team's objectives, roles, communication channels, values and working agreements to promote collaboration and accountability. We used the Agile Team Charter as a reference to guide how team members should work together and fulfil their responsibilities. When the team composition changed, we recognized the need to revise the charter to reflect the updated team structure and responsibilities so that expectations remained clear.
+
+**Result:** This experience strengthened my understanding of the Product Owner's responsibility in maintaining alignment between the project's vision and the team's activities. I learned that an Agile Team Charter helps prevent misunderstandings, establishes accountability and creates a common understanding of how the team should operate. I also realized that the charter should not be treated as a once-off document but should be reviewed and updated whenever team membership, responsibilities or working arrangements change. In future projects, I will encourage regular reviews of the team charter to ensure that it remains relevant and supports effective collaboration.
 
 ---
 
@@ -250,18 +256,6 @@ Varsity MentorHub is a team project aimed at connecting university students with
 |US11| As a Student or Tutor, I want to send direct messages and receive booking alerts, so that I stay informed about scheduled sessions.|
 |US12| As a Quality Assurance Team, I want to conduct end-to-end testing across all user journeys, so that critical bugs are triaged and resolved before release.|
 |US13| As a Project Team, I want to optimize application performance and deliver our final presentation, so that the project successfully meets all academic standards.|
-
-## Breaking Stories into Tasks
-A user story can be divided into smaller development tasks.
-For example, if user registration is included in the approved project requirements, its tasks might include:
-
-1. Confirm the registration requirements.
-2. Design the registration interface.
-3. Implement the required frontend form.
-4. Implement the relevant backend functionality.
-5. Validate the submitted information.
-6. Test the registration process.
-7. Document the results.
    
 ## Evidence
 These screenshots provide evidence of User Stories and Task for Varsity MentorHub.
@@ -294,7 +288,13 @@ These screenshots provide evidence of User Stories and Task for Varsity MentorHu
 </div>
 
 ## Reflection
-Varsity MentorHub needed to address the needs of students who could benefit from mentorship and accessible learning resources. My responsibility was to help ensure that the product requirements reflected user needs and could be broken down into manageable development tasks. I considered how user stories could describe the needs of different users and explain the value they would receive from the platform. These stories could then be translated into smaller tasks to guide development and clarify the work required. Through this process, I learned that well-defined user stories help the team understand what needs to be developed and why it matters. I also recognized the importance of clear acceptance criteria to ensure that completed features meet the intended requirements.
+**Situation:** During the development of the Varsity MentorHub project, the team needed to understand the needs and expectations of its target users, particularly students seeking mentorship and accessible learning resources. It was important to ensure that the proposed system addressed real user needs.
+
+**Task:** My responsibility was to contribute to defining and understanding the product requirements by using user stories to describe what different users needed from the platform and the value these features would provide.
+
+**Action:** I considered the different types of users who would interact with Varsity MentorHub and how their needs could be represented through user stories. I focused on understanding the purpose of each requirement and how it could be translated into manageable development tasks. I also recognized the importance of writing clear acceptance criteria to establish what each feature should achieve and how the team could determine whether it met the expected requirements.
+
+**Result:** This process improved my understanding of how user stories connect user needs with the actual development of a software product. I learned that well-defined user stories help prevent misunderstandings, guide sprint planning and ensure that development remains focused on delivering value to users. In future projects, I will aim to write more specific user stories, include measurable acceptance criteria and ensure that requirements are clearly understood before development begins.
 
 ---
 
@@ -307,7 +307,13 @@ Varsity MentorHub needed to address the needs of students who could benefit from
      width="700">
 
 ## Reflection
-During the development of Varsity MentorHub, the team had several project activities and potential features that needed to be organized and prioritized. My responsibility was to contribute to product planning and ensure that the work remained aligned with the project's objectives. The team used a Trello board with columns such as Product Backlog, In Progress and Completed to track activities and monitor progress. This visual approach helped make the status of project work easier to understand. Through this experience, I learned that a product backlog supports effective planning by helping the team identify and priorities important work. I also realized that the backlog must be reviewed and updated regularly to ensure that outstanding tasks remain visible and relevant.
+**Situation:** During the development of the Varsity MentorHub project, the team identified several requirements, features and development activities that needed to be organized and prioritized to ensure that the project objectives were achieved.
+
+**Task:** My responsibility was to contribute to product planning by helping ensure that project activities were organized according to their importance and aligned with the overall goals of Varsity MentorHub.
+
+**Action:** The team used Trello to manage and visualize the product backlog. The board included columns such as Product Backlog, In Progress and Completed, which allowed us to monitor the status of different activities. I used this approach to understand the outstanding work, identify tasks that required attention and follow the progress of project activities. I also recognized the importance of prioritizing tasks according to their value and relevance to the project requirements.
+
+**Result:** This experience helped me understand how a product backlog provides direction for development by organizing requirements and making priorities visible to the team. I learned that the backlog is not a fixed task list but a continuously updated document that must reflect changing project needs. In future projects, I will ensure that backlog items are clearly defined, appropriately prioritized and reviewed regularly to support effective planning and timely delivery.
 
 ---
 
@@ -348,9 +354,14 @@ These screenshots provide evidence of the sprint backlog for Varsity MentorHub.
 </div>
 
 ## Reflection
-### Sprint Backlog Reflection
 
-During the development of the Varsity MentorHub project, the team needed to organize project requirements and development activities into smaller, manageable tasks to ensure that sprint objectives could be achieved within the allocated time. My responsibility was to contribute to the sprint backlog by understanding my assigned tasks, keeping track of their progress and ensuring that my work contributed towards the team's sprint goals. I used the sprint backlog to identify the tasks assigned to me, understand their priorities and monitor which activities were completed, in progress or still outstanding. I also considered how breaking larger activities into smaller tasks made the workload easier to manage. Where tasks required attention, I recognized the importance of communicating progress and identifying possible delays so that they could be addressed before affecting the sprint goals. This helped me understand how the sprint backlog supports task allocation, transparency and accountability within an Agile team. I learned that completing assigned tasks is not the only responsibility; regularly monitoring progress, communicating challenges and managing time are equally important. In future sprints, I will be more proactive in updating task statuses, communicating delays early and ensuring that my contributions align with the sprint objectives.
+**Situation:** During the development of the Varsity MentorHub project, the team needed to organize project requirements and development activities into smaller, manageable tasks to ensure that sprint objectives could be achieved within the allocated time.
+
+**Task:** My responsibility was to contribute to the sprint backlog by understanding my assigned tasks, keeping track of their progress and ensuring that my work contributed towards the team's sprint goals.
+
+**Action:** I used the sprint backlog to identify the tasks assigned to me, understand their priorities and monitor which activities were completed, in progress or still outstanding. I also considered how breaking larger activities into smaller tasks made the workload easier to manage. Where tasks required attention, I recognized the importance of communicating progress and identifying possible delays so that they could be addressed before affecting the sprint goals.
+
+**Result:** This helped me understand how the sprint backlog supports task allocation, transparency and accountability within an Agile team. I learned that completing assigned tasks is not the only responsibility; regularly monitoring progress, communicating challenges and managing time are equally important. In future sprints, I will be more proactive in updating task statuses, communicating delays early and ensuring that my contributions align with the sprint objectives.
 
 ---
 
@@ -392,5 +403,10 @@ The following Word documents provide supporting evidence of the project activiti
 </iframe>
 
 ## Reflection
-### Agile Logbook Reflection
-Throughout the Varsity MentorHub project, the team needed to maintain a record of development activities, sprint progress, challenges, decisions and individual contributions to demonstrate how the project evolved over time. My responsibility was to contribute to maintaining the Agile logbook by documenting relevant project activities, tracking progress and reflecting on the work completed during the development process. I used the Agile logbook as a record of project activities and progress, including completed work, outstanding tasks, challenges and lessons learned. I also reflected on how documenting these activities helps the team keep track of responsibilities and identify areas that require improvement. This process highlighted the importance of recording information accurately and consistently rather than relying on memory at the end of a sprint. Through this experience, I developed a better understanding of how Agile documentation supports accountability, transparency and continuous improvement. I learned that the logbook is not simply a record of completed activities but also evidence of individual participation, problem-solving and the team's development journey. In future projects, I will update my logbook consistently after completing activities, include specific details about challenges and solutions, and ensure that my reflections clearly demonstrate my individual contributions and learning.
+**Situation:** Throughout the Varsity MentorHub project, the team needed to maintain a record of development activities, sprint progress, challenges, decisions and individual contributions to demonstrate how the project evolved over time.
+
+**Task:** My responsibility was to contribute to maintaining the Agile logbook by documenting relevant project activities, tracking progress and reflecting on the work completed during the development process.
+
+**Action:** I used the Agile logbook as a record of project activities and progress, including completed work, outstanding tasks, challenges and lessons learned. I also reflected on how documenting these activities helps the team keep track of responsibilities and identify areas that require improvement. This process highlighted the importance of recording information accurately and consistently rather than relying on memory at the end of a sprint.
+
+**Result:** Through this experience, I developed a better understanding of how Agile documentation supports accountability, transparency and continuous improvement. I learned that the logbook is not simply a record of completed activities but also evidence of individual participation, problem-solving and the team's development journey. In future projects, I will update my logbook consistently after completing activities, include specific details about challenges and solutions, and ensure that my reflections clearly demonstrate my individual contributions and learning.
